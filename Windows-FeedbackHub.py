@@ -505,17 +505,17 @@ class WindowsFeedback(tk.Tk):
         self._slowdown_var = tk.DoubleVar(value=10)
 
         self._add_setting(
-            sc, "How fast does Windows 11 25H2 feel compared to previous versions?",
-            "WPM", self._wpm_var, 10, 300, first=True,
+            sc, "How fast does 25H2 feel compared to 22H4?",
+            "W", self._wpm_var, 10, 300, first=True,
         )
         self._add_sep(sc)
         self._add_setting(
-            sc, "How often does Windows 11 25H2 make mistakes, like misinterpreting your input or showing the wrong UI?",
+            sc, "How often does Windows make mistakes?",
             "%", self._mistake_var, 0, 50,
         )
         self._add_sep(sc)
         self._add_setting(
-            sc, "How often does Windows 11 25H2 feel slow or unresponsive, like lagging or freezing briefly?",
+            sc, "How often does Windows feel slow or unresponsive?",
             "%", self._slowdown_var, 0, 50, last=True,
         )
 
